@@ -12,6 +12,8 @@ Combined with the adaptive TRV's allowing for multi-room temperature control.
 
 * Raspi home presence/activity detection controlling home energy saving (i.e.: router+modem power down, heating)
 
+* Open source, local Raspberry-pi powered voice assistant with portable pi-zero interface (Snips/Mycroft)
+
 
 
 
